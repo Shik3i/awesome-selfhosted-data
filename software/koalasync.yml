@@ -1,0 +1,11 @@
+name: "KoalaSync"
+website_url: "https://sync.koalastuff.net"
+source_code_url: "https://github.com/Shik3i/KoalaSync"
+description: "Lightweight browser extension and relay server for synchronized video playback (watch parties) on websites like Emby, Jellyfin, YouTube, and more."
+licenses:
+  - MIT
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Media Streaming - Video Streaming
