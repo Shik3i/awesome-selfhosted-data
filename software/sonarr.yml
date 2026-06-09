@@ -9,12 +9,12 @@ platforms:
 tags:
   - Media Management
 source_code_url: https://github.com/Sonarr/Sonarr
-stargazers_count: 13909
-updated_at: '2026-05-31'
+stargazers_count: 13943
+updated_at: '2026-06-07'
 archived: false
 current_release:
-  tag: v4.0.17.2967
-  published_at: '2026-05-04'
+  tag: v4.0.17.2969
+  published_at: '2026-06-05'
 commit_history:
   2025-07: 18
   2025-08: 17
@@ -27,4 +27,4 @@ commit_history:
   2026-03: 43
   2026-04: 52
   2026-05: 82
-  2026-06: 0
+  2026-06: 10

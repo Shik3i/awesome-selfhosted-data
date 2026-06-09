@@ -8,15 +8,15 @@ platforms:
   - Docker
 tags:
   - Task Management & To-do Lists
-stargazers_count: 19844
-updated_at: '2026-06-02'
+stargazers_count: 19940
+updated_at: '2026-06-08'
 archived: false
 current_release:
-  tag: v18.8.0
-  published_at: '2026-05-30'
+  tag: v18.9.1
+  published_at: '2026-06-05'
 commit_history:
   2026-02: 485
   2026-03: 648
   2026-04: 295
   2026-05: 683
-  2026-06: 72
+  2026-06: 217
