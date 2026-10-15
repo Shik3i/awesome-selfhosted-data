@@ -8,17 +8,14 @@ platforms:
 tags:
   - Self-hosting Solutions
 source_code_url: https://github.com/runtipi/runtipi
-stargazers_count: 9460
-updated_at: '2026-06-01'
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tipi.webp
+stargazers_count: 9686
+updated_at: '2026-09-12'
 archived: false
 current_release:
-  tag: v4.10.1-beta.1
-  published_at: '2026-06-02'
+  tag: nightly
+  published_at: '2024-02-09'
 commit_history:
-  2025-07: 10
-  2025-08: 44
-  2025-09: 71
-  2025-10: 64
   2025-11: 27
   2025-12: 8
   2026-01: 28
@@ -26,4 +23,8 @@ commit_history:
   2026-03: 42
   2026-04: 25
   2026-05: 2
-  2026-06: 1
+  2026-06: 4
+  2026-07: 5
+  2026-08: 15
+  2026-09: 1
+  2026-10: 0
